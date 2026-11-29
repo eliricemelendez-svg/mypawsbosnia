@@ -14,6 +14,7 @@ interface Props {
 }
 
 const { title, description = "Adopt a rescue dog from Bosnia. My Paws Bosnia rescues, rehabilitates, and rehomes stray dogs to families across Europe.", ogImage, jsonLd, lang = 'en' } = Astro.props;
+const isHolidaySeason = new Date() < new Date("2027-01-02");
 const t = useTranslations(lang);
 const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? "https://mypawsbosnia.org");
 const siteURL = Astro.site?.href ?? "https://mypawsbosnia.org";
@@ -102,8 +103,9 @@ const allJsonLd = jsonLd
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
   </head>
-  <body class="font-sans text-body bg-white min-h-screen flex flex-col">
+  <body class={`font-sans text-body bg-white min-h-screen flex flex-col ${isHolidaySeason ? 'holiday-season' : ''}`}>
     <Header lang={lang} />
+    {isHolidaySeason && <div id="snowfall" class="fixed inset-0 pointer-events-none z-[100]" aria-hidden="true" />}
     <!-- Floating donate button -->
     <button
       class="donate-urgent fixed bottom-6 right-6 z-[60] bg-teal text-white font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-teal/90 hover:shadow-xl transition-all text-sm"
@@ -154,5 +156,59 @@ const allJsonLd = jsonLd
         });
       });
     </script>
+
+    {isHolidaySeason && (
+      <style>
+        /* Holiday snowfall */
+        @keyframes snowfall {
+          0% { transform: translateY(-10px) translateX(0); opacity: 1; }
+          50% { opacity: 0.8; }
+          100% { transform: translateY(100vh) translateX(40px); opacity: 0; }
+        }
+        @keyframes snowfall-reverse {
+          0% { transform: translateY(-10px) translateX(0); opacity: 1; }
+          50% { opacity: 0.8; }
+          100% { transform: translateY(100vh) translateX(-30px); opacity: 0; }
+        }
+        .snowflake {
+          position: absolute;
+          top: -10px;
+          color: white;
+          opacity: 0;
+          font-size: 14px;
+          text-shadow: 0 0 3px rgba(255,255,255,0.5);
+          will-change: transform;
+        }
+
+        /* Festive card border shimmer */
+        .holiday-season .group.block {
+          border: 1px solid transparent;
+          background-image: linear-gradient(white, white), linear-gradient(135deg, #dc2626 0%, #16a34a 50%, #dc2626 100%);
+          background-origin: border-box;
+          background-clip: padding-box, border-box;
+        }
+      </style>
+      <script>
+        (function() {
+          const container = document.getElementById('snowfall');
+          if (!container) return;
+          const flakes = ['❄', '❅', '❆', '·'];
+          const count = window.innerWidth < 768 ? 15 : 30;
+          for (let i = 0; i < count; i++) {
+            const el = document.createElement('span');
+            el.className = 'snowflake';
+            el.textContent = flakes[Math.floor(Math.random() * flakes.length)];
+            el.style.left = Math.random() * 100 + '%';
+            el.style.fontSize = (8 + Math.random() * 12) + 'px';
+            el.style.opacity = (0.3 + Math.random() * 0.5).toString();
+            const duration = 6 + Math.random() * 10;
+            const delay = Math.random() * 12;
+            const anim = Math.random() > 0.5 ? 'snowfall' : 'snowfall-reverse';
+            el.style.animation = `${anim} ${duration}s ${delay}s linear infinite`;
+            container.appendChild(el);
+          }
+        })();
+      </script>
+    )}
   </body>
 </html>
