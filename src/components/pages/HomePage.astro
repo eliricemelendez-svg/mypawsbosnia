@@ -89,10 +89,10 @@ const prefix = lang === "en" ? "" : `/${lang}`;
 ---
 
 <Layout title={t('index.title')} description={t('index.description')} lang={lang}>
-  <!-- Urgency banner -->
-  <div class="bg-teal text-white text-center py-3 px-4">
+  <!-- Holiday banner -->
+  <div class="bg-gradient-to-r from-red-700 via-red-600 to-red-700 text-white text-center py-3 px-4">
     <p class="text-sm md:text-base font-semibold">
-      {t('index.urgency')} <a href={`${prefix}/apply`} class="underline hover:text-white/80 ml-1" set:html={applyCta[lang]} />
+      🎄 {t('index.urgency')} <a href={`${prefix}/adopt`} class="underline hover:text-white/80 ml-1" set:html={applyCta[lang]} />
     </p>
   </div>
 
