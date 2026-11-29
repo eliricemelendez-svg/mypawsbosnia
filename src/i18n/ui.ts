@@ -210,7 +210,8 @@ export const ui = {
     'successSlug.messageFb': 'Message us on Facebook',
 
     // Homepage: urgency banner
-    'index.urgency': 'Help them find a home before Christmas.',
+    'index.urgency': '60 dogs rescued. Still waiting for homes.',
+    'index.holidayBanner': 'Help them find a home for the holidays.',
 
     // Homepage: happy endings section
     'index.happyTitle': 'Happy Endings',
@@ -634,7 +635,8 @@ export const ui = {
     'successSlug.messageFb': 'Schreib uns auf Facebook',
 
     // Homepage: urgency banner
-    'index.urgency': 'Hilf ihnen, vor Weihnachten ein Zuhause zu finden.',
+    'index.urgency': '60 Hunde gerettet. Warten noch auf ein Zuhause.',
+    'index.holidayBanner': 'Hilf ihnen, f\u00fcr die Feiertage ein Zuhause zu finden.',
 
     // Homepage: happy endings section
     'index.happyTitle': 'Gl\u00fcckliche Enden',
@@ -1058,7 +1060,8 @@ export const ui = {
     'successSlug.messageFb': 'Stuur ons een bericht',
 
     // Homepage: urgency banner
-    'index.urgency': 'Help ze voor Kerstmis een thuis te vinden.',
+    'index.urgency': '60 honden gered. Wachten nog op een thuis.',
+    'index.holidayBanner': 'Help ze voor de feestdagen een thuis te vinden.',
 
     // Homepage: happy endings section
     'index.happyTitle': 'Gelukkige eindes',
@@ -1482,7 +1485,8 @@ export const ui = {
     'successSlug.messageFb': '\u00c9crivez-nous sur Facebook',
 
     // Homepage: urgency banner
-    'index.urgency': 'Aidez-les \u00e0 trouver un foyer avant No\u00ebl.',
+    'index.urgency': '60 chiens sauv\u00e9s. Ils attendent encore un foyer.',
+    'index.holidayBanner': 'Aidez-les \u00e0 trouver un foyer pour les f\u00eates.',
 
     // Homepage: happy endings section
     'index.happyTitle': 'Fins heureuses',
