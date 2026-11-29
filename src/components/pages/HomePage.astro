@@ -121,7 +121,7 @@ const isHolidaySeason = new Date() < new Date("2027-01-02");
             <a
               id="hero-dog-link"
               href={`${prefix}/adopt/${heroSlides[0].slug}`}
-              class={`inline-block px-8 py-3 font-semibold rounded-full transition-colors text-center ${isHolidaySeason ? 'bg-red-700 text-white hover:bg-red-600' : 'bg-teal text-white hover:bg-teal/90'}`}
+              class={`inline-block px-8 py-3 font-semibold rounded-full transition-colors text-center ${isHolidaySeason ? 'bg-green-700 text-white hover:bg-green-600' : 'bg-teal text-white hover:bg-teal/90'}`}
               data-meet-prefix={getMeetText("{NAME}", lang).replace("{NAME}", "")}
               data-lang-prefix={prefix}
             >
