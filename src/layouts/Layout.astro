@@ -173,12 +173,14 @@ const allJsonLd = jsonLd
         .snowflake {
           position: absolute;
           top: -10px;
-          color: #D4A843;
           opacity: 0;
           font-size: 14px;
-          text-shadow: 0 0 4px rgba(212,168,67,0.3);
           will-change: transform;
         }
+        .snowflake--gold { color: #D4A843; text-shadow: 0 0 4px rgba(212,168,67,0.3); }
+        .snowflake--red { color: #E88A8A; text-shadow: 0 0 4px rgba(197,48,48,0.2); }
+        .snowflake--green { color: #7BC48A; text-shadow: 0 0 4px rgba(45,122,58,0.2); }
+        .snowflake--white { color: #fff; text-shadow: 0 0 3px rgba(255,255,255,0.4); }
 
         /* Festive card border shimmer */
         .holiday-season .group.block {
@@ -193,10 +195,11 @@ const allJsonLd = jsonLd
           const container = document.getElementById('snowfall');
           if (!container) return;
           const flakes = ['❄', '❅', '❆', '✦'];
+          const colors = ['snowflake--gold', 'snowflake--gold', 'snowflake--white', 'snowflake--red', 'snowflake--green'];
           const count = window.innerWidth < 768 ? 12 : 25;
           for (let i = 0; i < count; i++) {
             const el = document.createElement('span');
-            el.className = 'snowflake';
+            el.className = 'snowflake ' + colors[Math.floor(Math.random() * colors.length)];
             el.textContent = flakes[Math.floor(Math.random() * flakes.length)];
             el.style.left = Math.random() * 100 + '%';
             el.style.fontSize = (8 + Math.random() * 10) + 'px';
