@@ -87,6 +87,18 @@ const heroText: Record<string, Record<Lang, HeroText>> = {
     nl: { line: "Een overlever met een onbreekbare geest. Na alles wat ze heeft meegemaakt, is ze nog steeds vol liefde.", alt: "Senka, een reddingshond bij My Paws Bosnia" },
     fr: { line: "Une survivante au caract\u00e8re indestructible. Apr\u00e8s tout ce qu\u2019elle a travers\u00e9, elle est toujours pleine d\u2019amour.", alt: "Senka, un chien sauv\u00e9 par My Paws Bosnia" },
   },
+  medo: {
+    en: { line: "A golden puppy with a sweet black mask. Playful, social, and looking for his family.", alt: "Medo, a rescued puppy at My Paws Bosnia" },
+    de: { line: "Ein goldener Welpe mit einer süßen schwarzen Maske. Verspielt, gesellig und auf der Suche nach seiner Familie.", alt: "Medo, ein geretteter Welpe bei My Paws Bosnia" },
+    nl: { line: "Een gouden puppy met een lief zwart masker. Speels, sociaal en op zoek naar zijn gezin.", alt: "Medo, een geredde puppy bij My Paws Bosnia" },
+    fr: { line: "Un chiot doré avec un joli masque noir. Joueur, sociable et à la recherche de sa famille.", alt: "Medo, un chiot sauvé par My Paws Bosnia" },
+  },
+  njegosh: {
+    en: { line: "A fluffy black and white puppy with a calm, gentle spirit. Ready for his forever home.", alt: "Njegosh, a rescued puppy at My Paws Bosnia" },
+    de: { line: "Ein flauschiger schwarz-weißer Welpe mit ruhigem, sanftem Wesen. Bereit für sein Zuhause.", alt: "Njegosh, ein geretteter Welpe bei My Paws Bosnia" },
+    nl: { line: "Een pluizige zwart-witte puppy met een rustig, zacht karakter. Klaar voor zijn thuis.", alt: "Njegosh, een geredde puppy bij My Paws Bosnia" },
+    fr: { line: "Un chiot noir et blanc tout doux au caractère calme et gentil. Prêt pour son foyer.", alt: "Njegosh, un chiot sauvé par My Paws Bosnia" },
+  },
   kiko: {
     en: { line: "Found starving with his ribs showing. Nursed back to health and now full of life.", alt: "Kiko, a rescued dog at My Paws Bosnia" },
     de: { line: "Ausgehungert gefunden, mit sichtbaren Rippen. Gesund gepflegt und jetzt voller Leben.", alt: "Kiko, ein geretteter Hund bei My Paws Bosnia" },
@@ -98,7 +110,7 @@ const heroText: Record<string, Record<Lang, HeroText>> = {
 // Ordered slug list for the slideshow
 export const heroSlugs = [
   "barney", "max", "nadia", "vanja", "luna", "daphne",
-  "maus", "freya", "luna-2", "nami", "nero", "atlas", "senka", "kiko",
+  "maus", "freya", "luna-2", "nami", "nero", "atlas", "senka", "medo", "njegosh", "kiko",
 ];
 
 export function getHeroText(slug: string, lang: Lang): HeroText {
