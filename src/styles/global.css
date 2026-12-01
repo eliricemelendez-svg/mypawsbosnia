@@ -6,8 +6,15 @@
   --color-slate-dark: #243137;
   --color-light-bg: #F4F6F7;
   --color-body: #5a6a73;
+  --color-holiday-primary: #1B3A5C;
+  --color-holiday-gold: #D4A843;
   --font-sans: 'Poppins', sans-serif;
   --font-script: 'Pacifico', cursive;
+}
+
+/* Holiday season palette swap */
+.holiday-season {
+  --color-teal: #1B3A5C;
 }
 
 /* Hide scrollbar for horizontal scroll sections */

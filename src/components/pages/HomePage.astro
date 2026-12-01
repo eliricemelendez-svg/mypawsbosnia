@@ -93,14 +93,25 @@ const isHolidaySeason = new Date() < new Date("2027-01-02");
 
 <Layout title={t('index.title')} description={t('index.description')} lang={lang}>
   {isHolidaySeason ? (
-    <div class="relative overflow-hidden bg-gradient-to-r from-red-800 via-red-700 to-green-800 text-white text-center py-4 px-4">
-      <div class="absolute inset-0 opacity-10" style="background-image: repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(255,255,255,0.1) 20px, rgba(255,255,255,0.1) 22px);" />
-      <p class="relative text-base md:text-lg font-bold tracking-wide">
-        🎄 {t('index.holidayBanner')} 🎁
-      </p>
-      <p class="relative mt-1">
-        <a href={`${prefix}/adopt`} class="inline-block mt-1 px-5 py-1.5 bg-white text-red-700 font-bold text-sm rounded-full hover:bg-white/90 transition-colors" set:html={applyCta[lang]} />
-      </p>
+    <div class="relative overflow-hidden bg-holiday-primary text-white py-5 px-4 md:px-8">
+      <div class="max-w-5xl mx-auto flex items-center justify-between gap-6">
+        <div class="flex items-center gap-4 min-w-0">
+          <div class="hidden sm:block w-px h-10 bg-holiday-gold/60 flex-shrink-0" />
+          <div class="min-w-0">
+            <p class="text-sm md:text-base font-medium text-white/90 leading-snug">
+              {t('index.holidayBanner')}
+            </p>
+            <p class="text-xs md:text-sm text-holiday-gold font-semibold mt-0.5 tracking-wide">
+              My Paws Bosnia
+            </p>
+          </div>
+        </div>
+        <a
+          href={`${prefix}/adopt`}
+          class="flex-shrink-0 inline-block px-6 py-2 bg-holiday-gold text-holiday-primary font-bold text-sm rounded-full hover:bg-holiday-gold/90 transition-colors"
+          set:html={applyCta[lang]}
+        />
+      </div>
     </div>
   ) : (
     <div class="bg-teal text-white text-center py-3 px-4">
@@ -123,11 +134,11 @@ const isHolidaySeason = new Date() < new Date("2027-01-02");
             <a
               id="hero-dog-link"
               href={`${prefix}/adopt/${heroSlides[0].slug}`}
-              class={`inline-block px-8 py-3 font-semibold rounded-full transition-colors text-center ${isHolidaySeason ? 'bg-amber-500 text-white hover:bg-amber-400' : 'bg-teal text-white hover:bg-teal/90'}`}
+              class={`inline-block px-8 py-3 font-semibold rounded-full transition-colors text-center ${isHolidaySeason ? 'bg-holiday-gold text-holiday-primary hover:bg-holiday-gold/90' : 'bg-teal text-white hover:bg-teal/90'}`}
               data-meet-prefix={getMeetText("{NAME}", lang).replace("{NAME}", "")}
               data-lang-prefix={prefix}
             >
-              {isHolidaySeason && '🎁 '}{getMeetText(heroSlides[0].name, lang)}
+              {getMeetText(heroSlides[0].name, lang)}
             </a>
             <button
               class="donate-urgent inline-block px-8 py-3 border-2 border-teal text-teal font-semibold rounded-full hover:bg-teal hover:text-white transition-colors text-center"

@@ -173,17 +173,17 @@ const allJsonLd = jsonLd
         .snowflake {
           position: absolute;
           top: -10px;
-          color: white;
+          color: #D4A843;
           opacity: 0;
           font-size: 14px;
-          text-shadow: 0 0 3px rgba(255,255,255,0.5);
+          text-shadow: 0 0 4px rgba(212,168,67,0.3);
           will-change: transform;
         }
 
         /* Festive card border shimmer */
         .holiday-season .group.block {
           border: 1px solid transparent;
-          background-image: linear-gradient(white, white), linear-gradient(135deg, #dc2626 0%, #16a34a 50%, #dc2626 100%);
+          background-image: linear-gradient(white, white), linear-gradient(135deg, #1B3A5C 0%, #D4A843 50%, #1B3A5C 100%);
           background-origin: border-box;
           background-clip: padding-box, border-box;
         }
@@ -192,17 +192,17 @@ const allJsonLd = jsonLd
         (function() {
           const container = document.getElementById('snowfall');
           if (!container) return;
-          const flakes = ['❄', '❅', '❆', '·'];
-          const count = window.innerWidth < 768 ? 15 : 30;
+          const flakes = ['❄', '❅', '❆', '✦'];
+          const count = window.innerWidth < 768 ? 12 : 25;
           for (let i = 0; i < count; i++) {
             const el = document.createElement('span');
             el.className = 'snowflake';
             el.textContent = flakes[Math.floor(Math.random() * flakes.length)];
             el.style.left = Math.random() * 100 + '%';
-            el.style.fontSize = (8 + Math.random() * 12) + 'px';
-            el.style.opacity = (0.3 + Math.random() * 0.5).toString();
-            const duration = 6 + Math.random() * 10;
-            const delay = Math.random() * 12;
+            el.style.fontSize = (8 + Math.random() * 10) + 'px';
+            el.style.opacity = (0.2 + Math.random() * 0.4).toString();
+            const duration = 8 + Math.random() * 12;
+            const delay = Math.random() * 14;
             const anim = Math.random() > 0.5 ? 'snowfall' : 'snowfall-reverse';
             el.style.animation = `${anim} ${duration}s ${delay}s linear infinite`;
             container.appendChild(el);
