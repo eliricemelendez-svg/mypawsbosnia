@@ -790,6 +790,7 @@ export const currentDogs: Dog[] = [
     age: "young",
     ageYears: 3.5,
     size: "medium",
+    pending: true,
     shortLine: "A survivor with an unbreakable spirit. After boarding, adoption, abandonment, and illness, Senka is still full of love.",
     description: "Senka has already been through more than most dogs see in a lifetime. She survived parvovirus, liver damage, an unnecessary second surgery, and abandonment. Yet through all of it, she remained affectionate, energetic, and trusting. She is good with other dogs, wonderful with children, and athletic. One important thing: Senka is an extraordinary climber who can scale practically any fence. She needs supervised outdoor time and an attentive, active family who take her climbing abilities seriously. After everything she has survived, she deserves a home where she can finally stay, feel safe, and be loved.",
     traits: [
