@@ -81,12 +81,6 @@ const heroText: Record<string, Record<Lang, HeroText>> = {
     nl: { line: "Vijf jaar oud, 70 cm zachtaardig en groot. Warme bruine ogen en een gestroomd vacht, op zoek naar een gezin.", alt: "Atlas, een reddingshond bij My Paws Bosnia" },
     fr: { line: "Cinq ans, 70 cm de douceur. Des yeux bruns chaleureux et un pelage bringé à la recherche d'une famille.", alt: "Atlas, un chien sauvé par My Paws Bosnia" },
   },
-  senka: {
-    en: { line: "A survivor with an unbreakable spirit. After everything she has been through, she is still full of love.", alt: "Senka, a rescued dog at My Paws Bosnia" },
-    de: { line: "Eine \u00dcberlebensk\u00fcnstlerin mit unzerbrechlichem Geist. Nach allem, was sie durchgemacht hat, ist sie immer noch voller Liebe.", alt: "Senka, ein geretteter Hund bei My Paws Bosnia" },
-    nl: { line: "Een overlever met een onbreekbare geest. Na alles wat ze heeft meegemaakt, is ze nog steeds vol liefde.", alt: "Senka, een reddingshond bij My Paws Bosnia" },
-    fr: { line: "Une survivante au caract\u00e8re indestructible. Apr\u00e8s tout ce qu\u2019elle a travers\u00e9, elle est toujours pleine d\u2019amour.", alt: "Senka, un chien sauv\u00e9 par My Paws Bosnia" },
-  },
   medo: {
     en: { line: "A golden puppy with a sweet black mask. Playful, social, and looking for his family.", alt: "Medo, a rescued puppy at My Paws Bosnia" },
     de: { line: "Ein goldener Welpe mit einer süßen schwarzen Maske. Verspielt, gesellig und auf der Suche nach seiner Familie.", alt: "Medo, ein geretteter Welpe bei My Paws Bosnia" },
@@ -110,7 +104,7 @@ const heroText: Record<string, Record<Lang, HeroText>> = {
 // Ordered slug list for the slideshow
 export const heroSlugs = [
   "barney", "max", "nadia", "vanja", "luna", "daphne",
-  "maus", "freya", "luna-2", "nami", "nero", "atlas", "senka", "medo", "njegosh", "kiko",
+  "maus", "freya", "luna-2", "nami", "nero", "atlas", "medo", "njegosh", "kiko",
 ];
 
 export function getHeroText(slug: string, lang: Lang): HeroText {
