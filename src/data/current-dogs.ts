@@ -897,7 +897,7 @@ export const currentDogs: Dog[] = [
     age: "puppy",
     ageYears: 0.33,
     size: "small",
-    facebookVideo: "https://www.facebook.com/groups/411964918958270/posts/3825103640977697/",
+    facebookVideo: "https://www.facebook.com/share/r/1FKz1A8Rm3/",
     shortLine: "Found starving with his ribs showing. Nursed back to health and now full of life.",
     description: "Kiko arrived at our shelter in terrible condition. He was just a tiny puppy, completely emaciated, with every rib visible through his skin. It was clear he had been surviving on almost nothing. With round-the-clock care, proper nutrition, and a lot of love, he made an incredible recovery. Today, Kiko is a completely different dog. He is playful, curious, and full of energy, but he also loves to settle down and relax next to people. He gets along wonderfully with other dogs, is great with cats, and is gentle and patient with children. With his beautiful hound-like ears, soulful eyes, and white-and-tan coat, Kiko is as handsome as he is sweet. He weighs around 8 to 9 kg. After everything he has been through, Kiko deserves a family who will never let him go hungry again.",
     traits: [
