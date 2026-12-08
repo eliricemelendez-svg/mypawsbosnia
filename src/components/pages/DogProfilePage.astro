@@ -77,12 +77,50 @@ const pageDesc = s.descTemplate
 
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start mb-8">
       <div class="md:sticky md:top-8">
-        <div class="hidden rounded-2xl overflow-hidden bg-black" id="lead-video-wrapper">
-          <video class="w-full rounded-2xl" id="lead-video" autoplay muted loop playsinline preload="metadata">
-            <source id="lead-video-src" type="video/mp4" />
-          </video>
+        {/* Thumbnails to switch between video and photos */}
+        {dog.facebookVideo && dogPhotos.length > 0 && (
+          <div class="flex gap-2 mb-3 overflow-x-auto scrollbar-hide">
+            <button
+              type="button"
+              class="lead-thumb flex-shrink-0 w-16 h-16 rounded-lg overflow-hidden border-2 border-teal bg-black relative"
+              data-lead-target="video"
+            >
+              <svg class="w-6 h-6 text-white absolute inset-0 m-auto" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            {dogPhotos.map((photo, i) => (
+              <button
+                type="button"
+                class:list={[
+                  "lead-thumb flex-shrink-0 w-16 h-16 rounded-lg overflow-hidden border-2",
+                  i === 0 ? "border-transparent" : "border-transparent",
+                ]}
+                data-lead-target={`photo-${i}`}
+              >
+                <Image src={photo} alt="" width={64} height={64} class="w-full h-full object-cover" />
+              </button>
+            ))}
+          </div>
+        )}
+
+        {/* Lead media area */}
+        <div class="rounded-2xl overflow-hidden bg-black" id="lead-video-wrapper" style={dog.facebookVideo ? "" : "display:none"}>
+          {dog.facebookVideo ? (
+            <iframe
+              id="lead-fb-video"
+              src={`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(dog.facebookVideo)}&show_text=false&autoplay=true&mute=true`}
+              style="width:100%;border:none;overflow:hidden;aspect-ratio:9/16;"
+              scrolling="no"
+              frameborder="0"
+              allowfullscreen={true}
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+            />
+          ) : (
+            <video class="w-full rounded-2xl" id="lead-video" autoplay muted loop playsinline preload="metadata">
+              <source id="lead-video-src" type="video/mp4" />
+            </video>
+          )}
         </div>
-        <div id="lead-photo-wrapper">
+        <div id="lead-photo-wrapper" style={dog.facebookVideo ? "display:none" : ""}>
           {leadPhoto ? (
             <button type="button" class="cursor-pointer border-0 p-0 bg-transparent" data-lightbox-trigger="0">
               <Image src={leadPhoto} alt={s.leadPhotoAlt.replace("{name}", dog.name).replace("{size}", dog.size)} width={500} class="w-full rounded-2xl hover:opacity-90 transition-opacity" />
@@ -237,20 +275,61 @@ const pageDesc = s.descTemplate
     });
   }
 
-  // Video: try language-specific version first, then fallback to default
+  // Lead media switcher (video / photos)
+  const videoWrapper = document.getElementById('lead-video-wrapper');
+  const photoWrapper = document.getElementById('lead-photo-wrapper');
+  const thumbs = document.querySelectorAll<HTMLButtonElement>('.lead-thumb');
+  const allPhotoBtns = document.querySelectorAll<HTMLButtonElement>('[data-lightbox-trigger]');
+
+  if (thumbs.length > 0 && videoWrapper && photoWrapper) {
+    // Store all photo images for swapping the lead
+    const leadPhotoImg = photoWrapper.querySelector('img');
+    const leadPhotoBtn = photoWrapper.querySelector('button');
+    const originalSrc = leadPhotoImg?.src || '';
+    const originalSrcset = leadPhotoImg?.srcset || '';
+
+    thumbs.forEach((thumb) => {
+      thumb.addEventListener('click', () => {
+        const target = thumb.dataset.leadTarget || '';
+
+        // Update active thumb border
+        thumbs.forEach((t) => {
+          t.classList.remove('border-teal');
+          t.classList.add('border-transparent');
+        });
+        thumb.classList.remove('border-transparent');
+        thumb.classList.add('border-teal');
+
+        if (target === 'video') {
+          videoWrapper.style.display = '';
+          photoWrapper.style.display = 'none';
+        } else if (target.startsWith('photo-')) {
+          const idx = parseInt(target.replace('photo-', ''), 10);
+          videoWrapper.style.display = 'none';
+          photoWrapper.style.display = '';
+          // Update lightbox trigger index
+          if (leadPhotoBtn) {
+            leadPhotoBtn.setAttribute('data-lightbox-trigger', String(idx));
+          }
+        }
+      });
+    });
+  }
+
+  // Fallback: self-hosted mp4 video (non-Facebook)
   const videoSection = document.getElementById('dog-video-section');
-  const leadVideoWrapper = document.getElementById('lead-video-wrapper');
   const leadVideo = document.getElementById('lead-video') as HTMLVideoElement;
-  const leadPhotoWrapper = document.getElementById('lead-photo-wrapper');
-  if (videoSection && leadVideoWrapper && leadVideo && leadPhotoWrapper) {
+  if (videoSection && videoWrapper && leadVideo && photoWrapper && !document.getElementById('lead-fb-video')) {
     const slug = videoSection.dataset.slug;
     const lang = videoSection.dataset.lang;
     const loadVideo = (url: string) => {
       const source = document.getElementById('lead-video-src') as HTMLSourceElement;
-      source.src = url;
-      leadVideo.load();
-      leadVideoWrapper.classList.remove('hidden');
-      leadPhotoWrapper.classList.add('hidden');
+      if (source) {
+        source.src = url;
+        leadVideo.load();
+        videoWrapper.style.display = '';
+        photoWrapper.style.display = 'none';
+      }
     };
     const langVideoUrl = lang && lang !== 'en' ? `/videos/${slug}-${lang}.mp4` : null;
     const defaultVideoUrl = `/videos/${slug}.mp4`;
