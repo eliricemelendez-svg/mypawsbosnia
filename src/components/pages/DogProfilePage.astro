@@ -279,14 +279,10 @@ const pageDesc = s.descTemplate
   const videoWrapper = document.getElementById('lead-video-wrapper');
   const photoWrapper = document.getElementById('lead-photo-wrapper');
   const thumbs = document.querySelectorAll<HTMLButtonElement>('.lead-thumb');
-  const allPhotoBtns = document.querySelectorAll<HTMLButtonElement>('[data-lightbox-trigger]');
 
   if (thumbs.length > 0 && videoWrapper && photoWrapper) {
-    // Store all photo images for swapping the lead
-    const leadPhotoImg = photoWrapper.querySelector('img');
+    const leadPhotoImg = photoWrapper.querySelector('img') as HTMLImageElement | null;
     const leadPhotoBtn = photoWrapper.querySelector('button');
-    const originalSrc = leadPhotoImg?.src || '';
-    const originalSrcset = leadPhotoImg?.srcset || '';
 
     thumbs.forEach((thumb) => {
       thumb.addEventListener('click', () => {
@@ -307,6 +303,14 @@ const pageDesc = s.descTemplate
           const idx = parseInt(target.replace('photo-', ''), 10);
           videoWrapper.style.display = 'none';
           photoWrapper.style.display = '';
+
+          // Swap the lead image src from the clicked thumbnail
+          const thumbImg = thumb.querySelector('img') as HTMLImageElement | null;
+          if (leadPhotoImg && thumbImg) {
+            leadPhotoImg.src = thumbImg.src;
+            leadPhotoImg.srcset = thumbImg.srcset || '';
+          }
+
           // Update lightbox trigger index
           if (leadPhotoBtn) {
             leadPhotoBtn.setAttribute('data-lightbox-trigger', String(idx));
