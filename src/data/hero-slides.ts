@@ -99,12 +99,19 @@ const heroText: Record<string, Record<Lang, HeroText>> = {
     nl: { line: "Uitgehongerd gevonden met zichtbare ribben. Gezond verzorgd en nu vol leven.", alt: "Kiko, een reddingshond bij My Paws Bosnia" },
     fr: { line: "Trouv\u00e9 affam\u00e9, les c\u00f4tes saillantes. Remis sur pied, il d\u00e9borde maintenant de vie.", alt: "Kiko, un chien sauv\u00e9 par My Paws Bosnia" },
   },
+  senka: {
+    en: { line: "A survivor with an unbreakable spirit. Spayed, vaccinated, and ready for her forever family.", alt: "Senka, a rescued dog at My Paws Bosnia" },
+    de: { line: "Eine Überlebenskünstlerin mit unzerbrechlichem Geist. Kastriert, geimpft und bereit für ihre Familie.", alt: "Senka, ein geretteter Hund bei My Paws Bosnia" },
+    nl: { line: "Een overlever met een onbreekbare geest. Gesteriliseerd, gevaccineerd en klaar voor haar gezin.", alt: "Senka, een reddingshond bij My Paws Bosnia" },
+    fr: { line: "Une survivante au caractère indestructible. Stérilisée, vaccinée et prête pour sa famille.", alt: "Senka, un chien sauvé par My Paws Bosnia" },
+  },
 };
 
 // Ordered slug list for the slideshow
 export const heroSlugs = [
   "barney", "max", "nadia", "vanja", "luna", "daphne",
   "maus", "freya", "luna-2", "nami", "nero", "atlas", "medo", "njegosh", "kiko",
+  "senka",
 ];
 
 export function getHeroText(slug: string, lang: Lang): HeroText {
