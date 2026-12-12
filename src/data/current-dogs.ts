@@ -959,6 +959,7 @@ export const currentDogs: Dog[] = [
     age: "young",
     ageYears: 3.5,
     size: "medium",
+    facebookVideo: "https://www.facebook.com/share/r/154SaQHoWqF/",
     shortLine: "A survivor with an unbreakable spirit. After everything she endured, Senka is ready to find her forever home.",
     description: "Senka has already been through more than most dogs see in a lifetime. She survived parvovirus, liver damage, an unnecessary second surgery, and abandonment. Yet through all of it, she remained affectionate, energetic, and trusting. She is good with other dogs, wonderful with children, and athletic. After everything she has survived, Senka deserves a family who will give her the safe, loving home she has always deserved.",
     traits: [
