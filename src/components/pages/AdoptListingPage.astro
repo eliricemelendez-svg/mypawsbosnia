@@ -36,6 +36,17 @@ const prefix = lang === "en" ? "" : `/${lang}`;
       <button data-filter="time" data-value="under3" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.under3')}</button>
       <button data-filter="time" data-value="3to12" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.3to12')}</button>
       <button data-filter="time" data-value="over1y" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.over1y')}</button>
+      <span class="w-px h-5 bg-gray-200"></span>
+      <button data-filter="sex" data-value="male" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.male')}</button>
+      <button data-filter="sex" data-value="female" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.female')}</button>
+      <span class="w-px h-5 bg-gray-200"></span>
+      <button data-filter="cats" data-value="yes" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.catFriendly')}</button>
+      <button data-filter="cats" data-value="no" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.notCatFriendly')}</button>
+      <span class="w-px h-5 bg-gray-200"></span>
+      <button data-filter="kids" data-value="yes" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.goodWithKids')}</button>
+      <button data-filter="kids" data-value="older-only" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.olderKidsOnly')}</button>
+      <span class="w-px h-5 bg-gray-200"></span>
+      <button data-filter="travel" data-value="yes" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.travelReady')}</button>
       <a href={`${prefix}/adopt`} id="clear-filters" class="hidden text-xs font-medium text-teal hover:underline ml-2">{t('adopt.clearFilters')}</a>
     </div>
     <p id="dog-count" class="text-sm text-body mt-4" data-showing-tpl={t('adopt.showing')} data-total={total}>
@@ -55,7 +66,7 @@ const prefix = lang === "en" ? "" : `/${lang}`;
           else timeCategory = "over1y";
         }
         return (
-          <div class="dog-card-wrapper" data-sex={dog.sex} data-age={dog.age} data-size={dog.size} data-time={timeCategory}>
+          <div class="dog-card-wrapper" data-sex={dog.sex} data-age={dog.age} data-size={dog.size} data-time={timeCategory} data-cats={dog.catFriendly ?? "unknown"} data-kids={dog.goodWithKids ?? "unknown"} data-travel={dog.travelReady === false ? "no" : "yes"}>
             <DogCard slug={dog.slug} name={dog.name} shortLine={shortLine} sex={dog.sex} age={dog.age} size={dog.size} pending={dog.pending} linkPrefix={`${prefix}/adopt`} lang={lang} />
           </div>
         );
@@ -114,11 +125,11 @@ const prefix = lang === "en" ? "" : `/${lang}`;
   const total = cards.length;
   const showingTpl = countEl?.dataset.showingTpl || "Showing {visible} of {total} dogs";
 
-  const activeFilters: Record<string, Set<string>> = { size: new Set(), age: new Set(), time: new Set() };
+  const activeFilters: Record<string, Set<string>> = { size: new Set(), age: new Set(), time: new Set(), sex: new Set(), cats: new Set(), kids: new Set(), travel: new Set() };
 
   function readFromURL() {
     const params = new URLSearchParams(window.location.search);
-    for (const key of ["size", "age", "time"]) {
+    for (const key of ["size", "age", "time", "sex", "cats", "kids", "travel"]) {
       const val = params.get(key);
       if (val) val.split(",").forEach((v) => activeFilters[key].add(v));
     }
@@ -131,7 +142,7 @@ const prefix = lang === "en" ? "" : `/${lang}`;
 
   function updateURL() {
     const params = new URLSearchParams();
-    for (const key of ["size", "age", "time"]) { if (activeFilters[key].size > 0) params.set(key, Array.from(activeFilters[key]).join(",")); }
+    for (const key of ["size", "age", "time", "sex", "cats", "kids", "travel"]) { if (activeFilters[key].size > 0) params.set(key, Array.from(activeFilters[key]).join(",")); }
     const qs = params.toString();
     window.history.replaceState({}, "", qs ? `${window.location.pathname}?${qs}` : window.location.pathname);
   }
@@ -141,7 +152,7 @@ const prefix = lang === "en" ? "" : `/${lang}`;
     const hasFilters = Object.values(activeFilters).some((s) => s.size > 0);
     cards.forEach((card) => {
       let show = true;
-      for (const key of ["size", "age", "time"]) { if (activeFilters[key].size > 0) { const val = card.dataset[key] ?? ""; if (!activeFilters[key].has(val)) { show = false; break; } } }
+      for (const key of ["size", "age", "time", "sex", "cats", "kids", "travel"]) { if (activeFilters[key].size > 0) { const val = card.dataset[key] ?? ""; if (!activeFilters[key].has(val)) { show = false; break; } } }
       card.classList.toggle("hidden", !show);
       if (show) visible++;
     });
