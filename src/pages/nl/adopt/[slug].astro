@@ -4,7 +4,7 @@ import { currentDogs } from "../../../data/current-dogs";
 import type { GetStaticPaths } from "astro";
 
 export const getStaticPaths: GetStaticPaths = () => {
-  return currentDogs.map((dog) => ({ params: { slug: dog.slug }, props: { dog } }));
+  return currentDogs.filter((d) => !d.enOnly).map((dog) => ({ params: { slug: dog.slug }, props: { dog } }));
 };
 
 const { dog } = Astro.props;

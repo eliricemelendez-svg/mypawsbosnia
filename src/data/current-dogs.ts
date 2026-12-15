@@ -17,6 +17,7 @@ export interface Dog {
   catFriendly?: "yes" | "no" | "unknown";
   goodWithKids?: "yes" | "older-only" | "unknown";
   travelReady?: boolean;
+  enOnly?: boolean;
   pending?: boolean;
   arrivedAt?: string;
   facebookVideo?: string;
@@ -211,6 +212,7 @@ export const currentDogs: Dog[] = [
     catFriendly: "unknown",
     goodWithKids: "yes",
     travelReady: true,
+    enOnly: true,
     shortLine: "A gentle, loyal girl with a beautiful golden coat. Currently in foster in Surrey, England.",
     description: "Vanja is a beautiful young Labrador mix who has been patiently waiting for the family she deserves. She has a wonderful, gentle personality and gets along with everyone she meets. She's great with children, friendly with people, and plays well with other dogs. Vanja is spayed, fully vaccinated, and currently in foster care in Surrey, England. She is available to adopters in the United Kingdom only.",
     traits: [

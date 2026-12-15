@@ -54,17 +54,22 @@ const heroImgMap: Record<string, ImageMetadata> = {
   senka: senkaImg,
 };
 
-const heroSlides = heroSlugs.map((slug) => {
-  const dog = currentDogs.find((d) => d.slug === slug);
-  const text = getHeroText(slug, lang);
-  return {
-    img: heroImgMap[slug],
-    slug,
-    name: dog?.name ?? slug,
-    line: text.line,
-    alt: text.alt,
-  };
-});
+const heroSlides = heroSlugs
+  .filter((slug) => {
+    const dog = currentDogs.find((d) => d.slug === slug);
+    return !(dog?.enOnly && lang !== "en");
+  })
+  .map((slug) => {
+    const dog = currentDogs.find((d) => d.slug === slug);
+    const text = getHeroText(slug, lang);
+    return {
+      img: heroImgMap[slug],
+      slug,
+      name: dog?.name ?? slug,
+      line: text.line,
+      alt: text.alt,
+    };
+  });
 
 const pastPhotos = import.meta.glob<{ default: ImageMetadata }>(
   "../../assets/past-rescues/*.{jpeg,jpg,png}",
