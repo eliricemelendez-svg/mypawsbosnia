@@ -893,6 +893,7 @@ export const currentDogs: Dog[] = [
     catFriendly: "yes",
     goodWithKids: "yes",
     travelReady: false,
+    pending: true,
     shortLine: "A fluffy black and white puppy with a calm, gentle nature. Social, cute, and ready for a family.",
     description: "Njegosh is an adorable fluffy puppy with a striking black and white coat. He is playful and social but a bit calmer than most puppies his age, which gives him a gentle, easy-going charm. He loves being around people and other dogs. He is expected to grow to around 15 kg. Njegosh is not yet neutered as he is still too young, but he is ready for his forever home.",
     traits: [
