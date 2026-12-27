@@ -219,7 +219,7 @@ export const ui = {
 
     // Homepage: urgency banner
     'index.urgency': '60 dogs rescued. Still waiting for homes.',
-    'index.holidayBanner': 'Every dog deserves a warm home for the holidays. Could yours be theirs?',
+    'index.holidayBanner': 'Can we find them a home before 2027? These dogs are still waiting.',
 
     // Homepage: happy endings section
     'index.happyTitle': 'Happy Endings',
@@ -661,7 +661,7 @@ export const ui = {
 
     // Homepage: urgency banner
     'index.urgency': '60 Hunde gerettet. Warten noch auf ein Zuhause.',
-    'index.holidayBanner': 'Jeder Hund verdient ein warmes Zuhause f\u00fcr die Feiertage. K\u00f6nnte deins ihres sein?',
+    'index.holidayBanner': 'Können wir ihnen vor 2027 ein Zuhause finden? Diese Hunde warten noch.',
 
     // Homepage: happy endings section
     'index.happyTitle': 'Gl\u00fcckliche Enden',
@@ -1103,7 +1103,7 @@ export const ui = {
 
     // Homepage: urgency banner
     'index.urgency': '60 honden gered. Wachten nog op een thuis.',
-    'index.holidayBanner': 'Elke hond verdient een warm thuis voor de feestdagen. Zou dat van jou het hunne kunnen zijn?',
+    'index.holidayBanner': 'Kunnen we ze voor 2027 een thuis geven? Deze honden wachten nog steeds.',
 
     // Homepage: happy endings section
     'index.happyTitle': 'Gelukkige eindes',
@@ -1545,7 +1545,7 @@ export const ui = {
 
     // Homepage: urgency banner
     'index.urgency': '60 chiens sauv\u00e9s. Ils attendent encore un foyer.',
-    'index.holidayBanner': 'Chaque chien m\u00e9rite un foyer chaleureux pour les f\u00eates. Le v\u00f4tre pourrait-il \u00eatre le leur\u00a0?',
+    'index.holidayBanner': 'Pouvons-nous leur trouver un foyer avant 2027 ? Ces chiens attendent toujours.',
 
     // Homepage: happy endings section
     'index.happyTitle': 'Fins heureuses',
