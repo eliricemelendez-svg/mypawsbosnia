@@ -87,6 +87,10 @@ export const ui = {
     'about.ctaTitle': 'Want to help?',
     'about.ctaText': 'Whether you adopt, donate, or share our page, every bit of support makes a real difference.',
     'about.meetDogs': 'Meet the dogs',
+    'about.impactTitle': 'Our impact so far',
+    'about.statDogsRehomed': 'Over 100 dogs found homes',
+    'about.statDogsInCare': '60+ dogs currently in care',
+    'about.statCountries': 'Homes in 10+ countries',
 
     // Adopt page
     'adopt.title': 'Adopt a Rescue Dog | Dogs Available Now | My Paws Bosnia',
@@ -230,6 +234,11 @@ export const ui = {
     'adoptSlug.whatsapp': 'WhatsApp our shelter',
     'adoptSlug.emailUs': 'Email us',
     'adoptSlug.share': "Share {name}'s profile",
+    'adoptSlug.urgencyBadge': 'Still looking for a home',
+    'adoptSlug.costReframe': 'Most adopters say it\'s the best investment they ever made. A dog from a breeder or pet shop costs \u00a31,000\u20133,000+.',
+    'adoptSlug.timeline': 'From application to your dog arriving home: typically 2\u20133 months.',
+    'adoptSlug.readyCta': 'Ready to change their life?',
+    'adoptSlug.readyCtaText': '{name} is waiting for someone just like you. Start the process today.',
 
     // Sponsor page
     'sponsor.pageTitle': 'Sponsor a Dog | My Paws Bosnia',
@@ -531,6 +540,10 @@ export const ui = {
     'about.ctaTitle': 'M\u00f6chtest du helfen?',
     'about.ctaText': 'Ob du adoptierst, spendest oder unsere Seite teilst \u2013 alles hilft den Hunden.',
     'about.meetDogs': 'Lerne die Hunde kennen',
+    'about.impactTitle': 'Unsere Wirkung bisher',
+    'about.statDogsRehomed': 'Mehr als 100 Hunde vermittelt',
+    'about.statDogsInCare': '60+ Hunde derzeit in Pflege',
+    'about.statCountries': 'Zuhause in 10+ Ländern',
 
     // Adopt page
     'adopt.title': 'Rettungshund adoptieren | Hunde jetzt verf\u00fcgbar | My Paws Bosnia',
@@ -672,6 +685,11 @@ export const ui = {
     'adoptSlug.whatsapp': 'WhatsApp ans Tierheim',
     'adoptSlug.emailUs': 'E-Mail schreiben',
     'adoptSlug.share': '{name}s Profil teilen',
+    'adoptSlug.urgencyBadge': 'Sucht noch ein Zuhause',
+    'adoptSlug.costReframe': 'Die meisten Adoptierenden sagen, es war die beste Entscheidung ihres Lebens. Ein Hund vom Z\u00fcchter oder aus der Zoohandlung kostet 1.000\u20133.000\u00a0\u20ac+.',
+    'adoptSlug.timeline': 'Von der Bewerbung bis zur Ankunft deines Hundes: in der Regel 2\u20133 Monate.',
+    'adoptSlug.readyCta': 'Bereit, sein Leben zu ver\u00e4ndern?',
+    'adoptSlug.readyCtaText': '{name} wartet auf jemanden wie dich. Starte den Prozess noch heute.',
 
     // Sponsor page
     'sponsor.pageTitle': 'Einen Hund sponsern | My Paws Bosnia',
@@ -973,6 +991,10 @@ export const ui = {
     'about.ctaTitle': 'Wil je helpen?',
     'about.ctaText': 'Of je nu adopteert, doneert of onze pagina deelt \u2013 alles helpt.',
     'about.meetDogs': 'Ontmoet de honden',
+    'about.impactTitle': 'Onze impact tot nu toe',
+    'about.statDogsRehomed': 'Meer dan 100 honden herplaatst',
+    'about.statDogsInCare': '60+ honden momenteel in zorg',
+    'about.statCountries': 'Thuis in 10+ landen',
 
     // Adopt page
     'adopt.title': 'Adopteer een asielhond | Honden nu beschikbaar | My Paws Bosnia',
@@ -1114,6 +1136,11 @@ export const ui = {
     'adoptSlug.whatsapp': 'WhatsApp ons asiel',
     'adoptSlug.emailUs': 'E-mail ons',
     'adoptSlug.share': 'Deel het profiel van {name}',
+    'adoptSlug.urgencyBadge': 'Zoekt nog een thuis',
+    'adoptSlug.costReframe': 'De meeste adoptanten zeggen dat het de beste investering was die ze ooit deden. Een hond van een fokker of dierenwinkel kost \u20ac1.000\u20133.000+.',
+    'adoptSlug.timeline': 'Van aanvraag tot de aankomst van je hond: doorgaans 2\u20133 maanden.',
+    'adoptSlug.readyCta': 'Klaar om hun leven te veranderen?',
+    'adoptSlug.readyCtaText': '{name} wacht op iemand zoals jij. Begin vandaag nog met het proces.',
 
     // Sponsor page
     'sponsor.pageTitle': 'Sponsor een hond | My Paws Bosnia',
@@ -1415,6 +1442,10 @@ export const ui = {
     'about.ctaTitle': 'Vous voulez aider\u00a0?',
     'about.ctaText': 'Que vous adoptiez, fassiez un don ou partagiez notre page, chaque geste compte vraiment.',
     'about.meetDogs': 'D\u00e9couvrir les chiens',
+    'about.impactTitle': 'Notre impact jusqu\u2019ici',
+    'about.statDogsRehomed': 'Plus de 100 chiens adopt\u00e9s',
+    'about.statDogsInCare': '60+ chiens actuellement en soin',
+    'about.statCountries': 'Des familles dans 10+ pays',
 
     // Adopt page
     'adopt.title': 'Adoptez un chien sauv\u00e9 | Chiens disponibles | My Paws Bosnia',
@@ -1556,6 +1587,11 @@ export const ui = {
     'adoptSlug.whatsapp': 'WhatsApp notre refuge',
     'adoptSlug.emailUs': 'Envoyez un e-mail',
     'adoptSlug.share': 'Partager le profil de {name}',
+    'adoptSlug.urgencyBadge': 'Cherche encore un foyer',
+    'adoptSlug.costReframe': 'La plupart des adoptants disent que c\u2019est le meilleur investissement qu\u2019ils aient jamais fait. Un chien d\u2019\u00e9levage ou d\u2019animalerie co\u00fbte 1\u00a0000\u20133\u00a0000\u00a0\u20ac+.',
+    'adoptSlug.timeline': 'De la candidature \u00e0 l\u2019arriv\u00e9e de votre chien : g\u00e9n\u00e9ralement 2\u00e0 3 mois.',
+    'adoptSlug.readyCta': 'Pr\u00eat(e) \u00e0 changer sa vie\u00a0?',
+    'adoptSlug.readyCtaText': '{name} attend quelqu\u2019un comme vous. Commencez le processus aujourd\u2019hui.',
 
     // Sponsor page
     'sponsor.pageTitle': 'Sponsoriser un chien | My Paws Bosnia',
