@@ -217,31 +217,41 @@ const pageDesc = s.descTemplate
 
     <PhotoLightbox photos={dogPhotos} name={dog.name} lang={lang} />
 
-    <div class="mt-12 bg-light-bg rounded-2xl p-8">
-      <h2 class="text-2xl font-bold text-slate-dark mb-2">{t('adoptSlug.feesTitle')}</h2>
-      <p class="text-body mb-6">{t('adoptSlug.feesIntro')}</p>
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
-        <div class="bg-white rounded-xl p-4 text-center">
-          <p class="text-sm text-body">{t('adoptSlug.uk')}</p>
-          <p class="text-xl font-bold text-slate-dark">~£500</p>
+    {dog.travelReady !== false ? (
+      <div class="mt-12 bg-light-bg rounded-2xl p-8">
+        <h2 class="text-2xl font-bold text-slate-dark mb-2">{t('adoptSlug.feesTitle')}</h2>
+        <p class="text-body mb-6">{t('adoptSlug.feesIntro')}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+          <div class="bg-white rounded-xl p-4 text-center">
+            <p class="text-sm text-body">{t('adoptSlug.uk')}</p>
+            <p class="text-xl font-bold text-slate-dark">~£500</p>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center">
+            <p class="text-sm text-body">{t('adoptSlug.europe')}</p>
+            <p class="text-xl font-bold text-slate-dark">€300–400</p>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center">
+            <p class="text-sm text-body">{t('adoptSlug.switzerland')}</p>
+            <p class="text-xl font-bold text-slate-dark">CHF 500–550</p>
+          </div>
         </div>
-        <div class="bg-white rounded-xl p-4 text-center">
-          <p class="text-sm text-body">{t('adoptSlug.europe')}</p>
-          <p class="text-xl font-bold text-slate-dark">€300–400</p>
-        </div>
-        <div class="bg-white rounded-xl p-4 text-center">
-          <p class="text-sm text-body">{t('adoptSlug.switzerland')}</p>
-          <p class="text-xl font-bold text-slate-dark">CHF 500–550</p>
+        <p class="text-sm text-body mb-4">{t('adoptSlug.brucellosis')}</p>
+        <p class="text-sm text-body mb-4">{t('adoptSlug.feesNote')}</p>
+        <p class="text-sm text-teal font-medium italic">{t('adoptSlug.costReframe')}</p>
+        <div class="mt-4 flex items-center gap-2 text-sm text-body">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-teal flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span>{t('adoptSlug.timeline')}</span>
         </div>
       </div>
-      <p class="text-sm text-body mb-4">{t('adoptSlug.brucellosis')}</p>
-      <p class="text-sm text-body mb-4">{t('adoptSlug.feesNote')}</p>
-      <p class="text-sm text-teal font-medium italic">{t('adoptSlug.costReframe')}</p>
-      <div class="mt-4 flex items-center gap-2 text-sm text-body">
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-teal flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-        <span>{t('adoptSlug.timeline')}</span>
+    ) : (
+      <div class="mt-12 bg-amber-50 rounded-2xl p-8 text-center">
+        <div class="flex items-center justify-center gap-2 mb-3">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <h2 class="text-xl font-bold text-slate-dark">{t('adoptSlug.notYetReadyTitle')}</h2>
+        </div>
+        <p class="text-body">{t('adoptSlug.notYetReadyText').replace('{name}', dog.name)}</p>
       </div>
-    </div>
+    )}
 
     {dog.pending ? (
       <div class="mt-12 bg-amber-50 rounded-2xl p-8 text-center">

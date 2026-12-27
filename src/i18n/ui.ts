@@ -237,6 +237,8 @@ export const ui = {
     'adoptSlug.urgencyBadge': 'Still looking for a home',
     'adoptSlug.costReframe': 'Most adopters say it\'s the best investment they ever made. A dog from a breeder or pet shop costs \u00a31,000\u20133,000+.',
     'adoptSlug.timeline': 'From application to your dog arriving home: typically 2\u20133 months.',
+    'adoptSlug.notYetReadyTitle': 'Not yet ready to travel',
+    'adoptSlug.notYetReadyText': '{name} is still too young to travel. You can apply now and we will keep you updated as they grow.',
     'adoptSlug.readyCta': 'Ready to change their life?',
     'adoptSlug.readyCtaText': '{name} is waiting for someone just like you. Start the process today.',
 
@@ -688,6 +690,8 @@ export const ui = {
     'adoptSlug.urgencyBadge': 'Sucht noch ein Zuhause',
     'adoptSlug.costReframe': 'Die meisten Adoptierenden sagen, es war die beste Entscheidung ihres Lebens. Ein Hund vom Z\u00fcchter oder aus der Zoohandlung kostet 1.000\u20133.000\u00a0\u20ac+.',
     'adoptSlug.timeline': 'Von der Bewerbung bis zur Ankunft deines Hundes: in der Regel 2\u20133 Monate.',
+    'adoptSlug.notYetReadyTitle': 'Noch nicht reisefertig',
+    'adoptSlug.notYetReadyText': '{name} ist noch zu jung zum Reisen. Du kannst dich jetzt bewerben und wir halten dich auf dem Laufenden.',
     'adoptSlug.readyCta': 'Bereit, sein Leben zu ver\u00e4ndern?',
     'adoptSlug.readyCtaText': '{name} wartet auf jemanden wie dich. Starte den Prozess noch heute.',
 
@@ -1139,6 +1143,8 @@ export const ui = {
     'adoptSlug.urgencyBadge': 'Zoekt nog een thuis',
     'adoptSlug.costReframe': 'De meeste adoptanten zeggen dat het de beste investering was die ze ooit deden. Een hond van een fokker of dierenwinkel kost \u20ac1.000\u20133.000+.',
     'adoptSlug.timeline': 'Van aanvraag tot de aankomst van je hond: doorgaans 2\u20133 maanden.',
+    'adoptSlug.notYetReadyTitle': 'Nog niet reisklaar',
+    'adoptSlug.notYetReadyText': '{name} is nog te jong om te reizen. Je kunt nu al een aanvraag doen en we houden je op de hoogte.',
     'adoptSlug.readyCta': 'Klaar om hun leven te veranderen?',
     'adoptSlug.readyCtaText': '{name} wacht op iemand zoals jij. Begin vandaag nog met het proces.',
 
@@ -1590,6 +1596,8 @@ export const ui = {
     'adoptSlug.urgencyBadge': 'Cherche encore un foyer',
     'adoptSlug.costReframe': 'La plupart des adoptants disent que c\u2019est le meilleur investissement qu\u2019ils aient jamais fait. Un chien d\u2019\u00e9levage ou d\u2019animalerie co\u00fbte 1\u00a0000\u20133\u00a0000\u00a0\u20ac+.',
     'adoptSlug.timeline': 'De la candidature \u00e0 l\u2019arriv\u00e9e de votre chien : g\u00e9n\u00e9ralement 2\u00e0 3 mois.',
+    'adoptSlug.notYetReadyTitle': 'Pas encore prêt à voyager',
+    'adoptSlug.notYetReadyText': '{name} est encore trop jeune pour voyager. Vous pouvez postuler maintenant et nous vous tiendrons informé de son évolution.',
     'adoptSlug.readyCta': 'Pr\u00eat(e) \u00e0 changer sa vie\u00a0?',
     'adoptSlug.readyCtaText': '{name} attend quelqu\u2019un comme vous. Commencez le processus aujourd\u2019hui.',
 
