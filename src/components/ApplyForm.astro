@@ -739,6 +739,17 @@ const jsStrings = JSON.stringify({
         return;
       }
 
+      // If user has pets, they must select which ones
+      const hasPetsVal = (document.getElementById('has_pets') as HTMLSelectElement)?.value;
+      const petTypesVal = (document.getElementById('pet_types') as HTMLInputElement)?.value;
+      if (hasPetsVal === 'Yes' && !petTypesVal) {
+        const petBubbles = document.getElementById('pet-bubbles');
+        petBubbles?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        petBubbles?.classList.add('ring-2', 'ring-red-400', 'rounded-xl', 'p-2');
+        setTimeout(() => petBubbles?.classList.remove('ring-2', 'ring-red-400', 'rounded-xl', 'p-2'), 3000);
+        return;
+      }
+
       submitBtn.disabled = true;
       submitBtn.textContent = i18n.sending;
 
