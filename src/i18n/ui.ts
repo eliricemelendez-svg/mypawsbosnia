@@ -40,7 +40,7 @@ export const ui = {
 
     // DonateBlock
     'donateBlock.title': 'Donate via PayPal',
-    'donateBlock.subtitle': 'Send any amount directly. Every euro goes to the dogs.',
+    'donateBlock.subtitle': 'Send any amount directly. Every pound goes to the dogs.',
     'donateBlock.copy': 'Copy',
     'donateBlock.copied': 'Copied!',
     'donateBlock.failed': 'Failed',
@@ -140,7 +140,7 @@ export const ui = {
     // Donate page
     'donatePage.title': 'Donate to Help Rescue Dogs in Bosnia | My Paws Bosnia',
     'donatePage.description': 'Your donation feeds, vaccinates, and shelters 60 rescue dogs in Bosnia. \u00a3210 feeds all the dogs for a week. Every penny goes directly to the dogs, no admin costs.',
-    'donatePage.heading': 'Every euro keeps them alive.',
+    'donatePage.heading': 'Every pound keeps them alive.',
     'donatePage.subtitle': 'No government funding. No corporate sponsors. Just one family and 60 dogs.',
     'donatePage.hubQuestion': 'How would you like to help?',
     'donatePage.hubDonateTitle': 'Make a donation',

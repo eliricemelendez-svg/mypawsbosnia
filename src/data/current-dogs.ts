@@ -97,7 +97,8 @@ export const currentDogs: Dog[] = [
     size: "small",
     catFriendly: "yes",
     goodWithKids: "yes",
-    travelReady: false,
+    travelReady: true,
+    pending: true,
     shortLine: "Bottle-fed since 48 hours old. Gentle, playful, and great with kids and cats.",
     description: "Max and his sister Nadia were rescued on May 3, 2026, just two days after they were born. They were found hungry and cold, unlikely to survive. Vesna's family bottle-fed them from 48 hours old and raised them by hand. Max is the lighter colored of the two. He's medium active, loves to sleep, and plays well with other dogs. He'll grow tall but stay light, up to around 12kg.",
     traits: [
