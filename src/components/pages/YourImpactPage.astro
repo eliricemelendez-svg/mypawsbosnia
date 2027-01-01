@@ -40,7 +40,7 @@ const alt = altText[lang];
     <h2 class="text-2xl font-bold text-slate-dark mb-2">{t('impact.foodTitle')}</h2>
     <p class="text-body mb-8">{t('impact.foodText')}</p>
     {foodPhotos.length > 0 ? (
-      <div class="grid grid-cols-3 md:grid-cols-5 lg:grid-cols-6 gap-2">
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-6 gap-2">
         {foodPhotos.map((photo) => (<Image src={photo} alt={alt.food} width={200} height={200} class="w-full aspect-square object-cover rounded-lg" />))}
       </div>
     ) : (
@@ -52,7 +52,7 @@ const alt = altText[lang];
     <h2 class="text-2xl font-bold text-slate-dark mb-2">{t('impact.vetTitle')}</h2>
     <p class="text-body mb-8">{t('impact.vetText')}</p>
     {vetPhotos.length > 0 ? (
-      <div class="grid grid-cols-3 md:grid-cols-5 lg:grid-cols-6 gap-2">
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-6 gap-2">
         {vetPhotos.map((photo) => (<Image src={photo} alt={alt.vet} width={200} height={200} class="w-full aspect-square object-cover rounded-lg" />))}
       </div>
     ) : (
@@ -64,7 +64,7 @@ const alt = altText[lang];
     <h2 class="text-2xl font-bold text-slate-dark mb-2">{t('impact.shelterTitle')}</h2>
     <p class="text-body mb-8">{t('impact.shelterText')}</p>
     {shelterPhotos.length > 0 ? (
-      <div class="grid grid-cols-3 md:grid-cols-5 lg:grid-cols-6 gap-2">
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-6 gap-2">
         {shelterPhotos.map((photo) => (<Image src={photo} alt={alt.shelter} width={200} height={200} class="w-full aspect-square object-cover rounded-lg" />))}
       </div>
     ) : (

@@ -43,7 +43,7 @@ const { photos, name, lang = 'en' } = Astro.props;
       >&#8250;</button>
     )}
 
-    <div class="max-w-5xl max-h-[90vh] w-full px-16 flex items-center justify-center">
+    <div class="max-w-5xl max-h-[90vh] w-full px-4 sm:px-16 flex items-center justify-center">
       {photos.map((photo, i) => (
         <Image
           src={photo}

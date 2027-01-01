@@ -105,8 +105,8 @@ const jsonLd = lang === "en" ? {
     <h2 class="text-2xl font-bold text-slate-dark text-center mb-8">{t('donatePage.impactTitle')}</h2>
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
       {impactTiers.map((tier) => (
-        <div class="bg-light-bg rounded-2xl p-6 text-center">
-          <p class="text-3xl font-bold text-teal" set:html={tier.amount} />
+        <div class="bg-light-bg rounded-2xl p-4 sm:p-6 text-center">
+          <p class="text-2xl sm:text-3xl font-bold text-teal" set:html={tier.amount} />
           <p class="text-sm text-body mt-2">{t(tier.key)}</p>
         </div>
       ))}
@@ -160,7 +160,7 @@ const jsonLd = lang === "en" ? {
       </div>
       <p class="text-sm text-body text-center">{t('donatePage.transparencyNote')}</p>
 
-      <div class="grid grid-cols-4 md:grid-cols-8 gap-1.5 mt-10">
+      <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-8 gap-1.5 mt-10">
         {allPhotos.map((photo) => (
           <Image src={photo} alt={alt.grid} width={120} height={120} class="w-full aspect-square object-cover rounded-md" />
         ))}

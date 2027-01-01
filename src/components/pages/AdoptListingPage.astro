@@ -33,20 +33,20 @@ const prefix = lang === "en" ? "" : `/${lang}`;
       <button data-filter="size" data-value="small" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.small')}</button>
       <button data-filter="size" data-value="medium" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.medium')}</button>
       <button data-filter="size" data-value="large" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.large')}</button>
-      <span class="w-px h-5 bg-gray-200"></span>
+      <span class="hidden sm:block w-px h-5 bg-gray-200"></span>
       <button data-filter="time" data-value="under3" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.under3')}</button>
       <button data-filter="time" data-value="3to12" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.3to12')}</button>
       <button data-filter="time" data-value="over1y" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.over1y')}</button>
-      <span class="w-px h-5 bg-gray-200"></span>
+      <span class="hidden sm:block w-px h-5 bg-gray-200"></span>
       <button data-filter="sex" data-value="male" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.male')}</button>
       <button data-filter="sex" data-value="female" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.female')}</button>
-      <span class="w-px h-5 bg-gray-200"></span>
+      <span class="hidden sm:block w-px h-5 bg-gray-200"></span>
       <button data-filter="cats" data-value="yes" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.catFriendly')}</button>
       <button data-filter="cats" data-value="no" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.notCatFriendly')}</button>
-      <span class="w-px h-5 bg-gray-200"></span>
+      <span class="hidden sm:block w-px h-5 bg-gray-200"></span>
       <button data-filter="kids" data-value="yes" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.goodWithKids')}</button>
       <button data-filter="kids" data-value="older-only" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.olderKidsOnly')}</button>
-      <span class="w-px h-5 bg-gray-200"></span>
+      <span class="hidden sm:block w-px h-5 bg-gray-200"></span>
       <button data-filter="travel" data-value="yes" class="filter-pill text-xs font-medium px-3 py-1.5 rounded-full border border-gray-200 text-body hover:border-teal hover:text-teal transition-colors">{t('adopt.travelReady')}</button>
       <a href={`${prefix}/adopt`} id="clear-filters" class="hidden text-xs font-medium text-teal hover:underline ml-2">{t('adopt.clearFilters')}</a>
     </div>
@@ -83,7 +83,7 @@ const prefix = lang === "en" ? "" : `/${lang}`;
   <section class="bg-light-bg py-16">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="text-3xl font-bold text-slate-dark text-center mb-12">{s.howTitle}</h2>
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
         {s.steps.map((step, i) => (
           <div class="text-center">
             <div class="w-14 h-14 bg-teal/10 rounded-full flex items-center justify-center mx-auto mb-4">
